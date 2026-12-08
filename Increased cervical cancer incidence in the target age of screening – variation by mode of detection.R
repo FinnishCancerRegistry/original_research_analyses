@@ -6,7 +6,7 @@
 # ¹ University of Helsinki, Faculty of Medicine, Finland
 # ² Finnish Cancer Registry, Finland
 #
-# Link to publication: TBA (unpublished)
+# Link to publication: https://onlinelibrary.wiley.com/doi/10.1002/ijc.70371
 #
 #####################################################################################################################################
 
